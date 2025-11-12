@@ -1,4 +1,27 @@
-myvenv
-Scripts
-pyvenv.cfg
-Lib
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment folders
+venv/
+env/
+ENV/
+.venv/
+.env/
+myvenv/
+
+# Ignore system or editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ignore build/distribution folders
+build/
+dist/
+*.egg-info/
+
+# Ignore logs or temp files
+*.log
